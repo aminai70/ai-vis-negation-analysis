@@ -1,0 +1,15 @@
+Group,Layer,Median Distance
+Label changed,Embedding,0.0
+Label changed,Layer 1,0.00041490793
+Label changed,Layer 2,0.0010203123
+Label changed,Layer 3,0.0027328432
+Label changed,Layer 4,0.0030013323
+Label changed,Layer 5,0.8653766
+Label changed,Layer 6,1.4244171
+Label unchanged,Embedding,0.0
+Label unchanged,Layer 1,0.00037881732
+Label unchanged,Layer 2,0.0010301769
+Label unchanged,Layer 3,0.0018689334
+Label unchanged,Layer 4,0.002169311
+Label unchanged,Layer 5,0.14376596
+Label unchanged,Layer 6,0.19460768
